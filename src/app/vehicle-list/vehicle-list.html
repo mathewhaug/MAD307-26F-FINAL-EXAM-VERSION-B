@@ -1,0 +1,13 @@
+<h1>Vehicles</h1>
+
+<div class="vehicle-grid">
+  @for (vehicle of vehicles(); track vehicle.id) {
+    <div class="vehicle">
+      <h2>{{ vehicle.year }} {{ vehicle.make }} {{ vehicle.model }}</h2>
+      <p>${{ vehicle.price }}</p>
+      <p>Mileage: {{ vehicle.mileage }}</p>
+      <p>Features: {{ vehicle.features }}</p>
+      <a [routerLink]="['/vehicles', vehicle.id]">View details</a>
+    </div>
+  }
+</div>

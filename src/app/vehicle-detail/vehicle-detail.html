@@ -1,0 +1,14 @@
+@if (vehicle(); as vehicle) {
+  <h1>{{ vehicle.year }} {{ vehicle.make }} {{ vehicle.model }}</h1>
+  <p><strong>Price:</strong> ${{ vehicle.price }}</p>
+  <p><strong>Mileage:</strong> {{ vehicle.mileage }}</p>
+  <p><strong>Fuel Type:</strong> {{ vehicle.fuelType }}</p>
+  <p><strong>Transmission:</strong> {{ vehicle.transmission }}</p>
+  <p><strong>Colour:</strong> {{ vehicle.colour }}</p>
+  <p><strong>Features:</strong> {{ vehicle.features }}</p>
+  <p>{{ vehicle.description }}</p>
+} @else {
+  <p>No vehicle loaded</p>
+}
+
+<a routerLink="/">Back to vehicles</a>
